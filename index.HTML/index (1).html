@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <title>ngawi cafe</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;800&display=swap">
+  <style>
+    body {
+      background-color: #F2F1EE;
+      font-family: 'Geist', system-ui, sans-serif;
+      color: #111111;
+      margin: 0;
+    }
+
+    #hero {
+      text-align: center;
+      padding: 56px 20px 24px;
+    }
+
+    #hero h1 {
+      font-size: 96px;
+      letter-spacing: -4px;
+      margin: 0;
+    }
+
+    .tagline {
+      color: #6B6B6B;
+      font-size: 20px;
+    }
+
+    h2 {
+      font-size: 30px;
+      letter-spacing: -1px;
+    }
+
+    blockquote {
+      background-color: #F2F1EE;
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin: 16px 0;
+      font-size: 20px;
+    }
+
+    mark {
+      background-color: #FFE8D6;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+    }
+
+    th, td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid #EEEEEE;
+    }
+
+    th {
+      color: gray;
+      font-weight: normal;
+    }
+
+    dt {
+      font-weight: bold;
+    }
+
+    dd {
+      margin: 0 0 8px 0;
+    }
+
+    a {
+      color: #E8590C;
+      font-weight: bold;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 28px;
+      padding: 8px 28px 24px;
+    }
+
+    .tag {
+      background-color: #FFE8D6;
+      color: #B4400A;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 2px 10px;
+      border-radius: 20px;
+    }
+
+    .vegan {
+      background-color: #E6F4EA;
+      color: #1E7A45;
+    }
+
+    #specials {
+      background-color: #111111;
+      color: white;
+    }
+
+    .navbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px;
+      width: fit-content;
+      margin: 20px auto 0;
+      padding: 6px;
+      background-color: white;
+      border-radius: 30px;
+    }
+
+    .navbar a {
+      color: #111111;
+      font-weight: normal;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 30px;
+    }
+
+    .navbar .cta {
+      background-color: #111111;
+      color: white;
+    }
+
+    button {
+      background-color: #E8590C;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      padding: 16px 34px;
+      font-family: inherit;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #open {
+      display: inline-block;
+      background-color: #E6F4EA;
+      color: #1E7A45;
+      padding: 4px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1120px;
+      margin: 28px auto;
+      padding: 0 24px;
+    }
+
+    .wide {
+      grid-column: span 2;
+    }
+
+    .tall {
+      grid-row: span 2;
+    }
+
+    iframe {
+      width: 100%;
+      height: 220px;
+      border: none;
+      border-radius: 16px;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    footer {
+      text-align: center;
+      color: #6B6B6B;
+      padding: 32px 20px;
+    }
+
+    figure {
+      margin: 0;
+    }
+
+    figure img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 16px;
+    }
+
+    figcaption, time {
+      color: #9A9A9A;
+      font-size: 14px;
+    }
+
+    details {
+      border-bottom: 1px solid #EEEEEE;
+      padding: 12px 0;
+    }
+
+    summary {
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    aside {
+      background-color: #E8590C;
+      color: white;
+      border-radius: 28px;
+      padding: 8px 28px;
+    }
+
+    kbd {
+      background-color: white;
+      color: #111111;
+      padding: 2px 8px;
+      border-radius: 8px;
+    }
+
+    .full {
+      grid-column: 1 / -1;
+    }
+
+    form {
+      max-width: 640px;
+    }
+
+    fieldset {
+      border: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    legend {
+      font-weight: bold;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: none;
+      border-radius: 14px;
+      background-color: #F2F1EE;
+      font-family: inherit;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+    input[type=radio], input[type=checkbox] {
+      width: auto;
+    }
+
+    input[type=submit] {
+      background-color: #111111;
+      color: white;
+      border-radius: 30px;
+      font-weight: bold;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+
+    @media (max-width: 600px) {
+      .grid {
+        grid-template-columns: 1fr;
+        padding: 0 16px;
+      }
+      .wide, .tall, .full {
+        grid-column: auto;
+        grid-row: auto;
+      }
+      #hero h1 {
+        font-size: 56px;
+        letter-spacing: -2px;
+      }
+    }
+
+    .navbar svg {
+      align-self: center;
+      margin: 0 6px;
+    }
+
+    circle {
+      fill: none;
+      stroke: white;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 16px;
+    }
+
+    canvas {
+      margin-top: 20px;
+    }
+
+    .disclaimer {
+      width: 90%;
+      max-width: 560px;
+      box-sizing: border-box;
+      margin: 20px auto;
+      padding: 14px 20px;
+      text-align: center;
+      background-color: #FFE8D6;
+      color: #B4400A;
+      border: 2px dashed #E8590C;
+      border-radius: 16px;
+    }
+
+    .bottom-actions {
+      max-width: 1120px;
+      margin: 0 auto 24px;
+      padding: 0 24px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="#menu">menu</a>
+      <a href="#specials">spesial</a>
+      <a href="#find">find</a>
+      <a class="cta" href="#book">book</a>
+    </nav>
+
+    <div id="hero">
+      <h1>cafe</h1>
+      <p id="open">ya <br> begitulah</p>
+      <br>
+      <a href="#book"><button type="button">Order now</button></a>
+    </div>
+  </header>
+
+  <main class="grid">
+
+    <section class="card full" id="book">
+      <h2>detailing</h2>
+      <form onsubmit="alert('cuma main-main, nggak kekirim ya (data kamu aman, tidak disimpan)'); return false;">
+        <fieldset>
+          <legend>bersetifikat resmi dari ngawi</legend>
+          <label for="name">ngawi cafe</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <label for="day">Day</label>
+          <input type="date" id="day" name="day">
+          <label for="time">Time</label>
+          <input type="time" id="time" name="time">
+        </fieldset>
+        <label for="guests">Guests</label>
+        <input type="number" id="guests" name="guests" min="1" max="8" value="2">
+        <p>Where do you want to sit?</p>
+        <label><input type="radio" name="seat" value="inside" checked> Inside</label>
+        <label><input type="radio" name="seat" value="terrace"> On the terrace</label>
+        <label><input type="checkbox" name="birthday"> It is a birthday</label>
+        <label for="notes">Anything else?</label>
+        <textarea id="notes" name="notes" rows="3"></textarea>
+        <input type="submit" value="Book my table">
+      </form>
+    </section>
+
+    <section class="card wide" id="story">
+      <h2>yaudahlah</h2>
+      <img src="https://www.w3schools.com/w3images/coffeeshop.jpg" alt="Our café with wooden tables" width="400">
+    </section>
+
+    <section class="card" id="specials">
+      <h2>amba donut toping muani</h2>
+      <p><del>muani</del> <ins>10.000rp</ins> <mark>abi reza</mark></p>
+      <article>
+        <h3>cromboloni</h3>
+        <p>ada pas <time datetime="2026-11-10">nov 10</time></p>
+        <figure>
+          <img src="https://www.w3schools.com/w3images/cherries.jpg" alt="Fresh cherries">
+          <figcaption>kue ngawi import prancis enak ya</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>enak mas</h2>
+      <blockquote>suelkit ripuh busung lapawr hiv gonore sifilis ruamh kardus.alah miskin</blockquote>
+      <blockquote>om isnan 2 rebu miskin anjing</blockquote>
+      <p>0am, from <cite>amba ngawi</cite></p>
+      <p>meme</p>
+      <p>absurd</p>
+    </section>
+
+    <section class="card" id="menu">
+      <h2>amba donut toping muani</h2>
+      <p>
+        <img src="https://www.w3schools.com/w3images/croissant.jpg" alt="Croissant" height="120" style="border-radius:16px;">
+        <img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="Sandwich" height="120" style="border-radius:16px;">
+        <img src="https://www.w3schools.com/w3images/popsicle.jpg" alt="Popsicle" height="120" style="border-radius:16px;">
+      </p>
+      <table>
+        <tr><th>makanan/minuman <span class="tag">anyar</span></th><th>harga</th></tr>
+        <tr><td>&#9749; donut muani <span class="tag">New</span></td><td>5 rebu</td></tr>
+        <tr><td>&#9749; kawngkung bunda rahma <span class="tag">New</span></td><td>100 rebu</td></tr>
+        <tr><td>&#129360; paket dalot kanan kerkez kiri auto ws</td><td>1 IHSG</td></tr>
+        <tr><td>&#129374; arak ngawi</td><td>3 rebu</td></tr>
+        <tr><td>&#127826; apel hijau mas rian <span class="tag vegan">Vegan</span></td><td>2 IHSG</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2 id="hours">jam buka</h2>
+      <dl>
+        <dt>senin sampai jumat</dt>
+        <dd>8:00 sampai 12:00</dd>
+        <dt>sabtu to minggu</dt>
+        <dd>12:00 to 0:00</dd>
+      </dl>
+      <p>subrek di ig <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">ig</a></p>
+    </section>
+
+    <section class="card wide">
+      <h2 id="find">find us</h2>
+      <iframe src="https://maps.google.com/maps?q=Chania&output=embed" title="Peta lokasi" width="100%" height="300"></iframe>
+    </section>
+
+    <section class="card wide">
+      <h2>Questions</h2>
+      <details open>
+        <summary>buat orang have ada ga mas?</summary>
+        <p>ada itu tuh paket dalot kanan kerkez kiri auto ws sama apel hijau mas rian.</p>
+      </details>
+      <details>
+        <summary>ada surya ga?</summary>
+        <p>adaa mas.</p>
+      </details>
+      <details>
+        <summary>ada pertanyaan</summary>
+        <p>Your answer.</p>
+      </details>
+    </section>
+
+    <aside>
+      <h2>wifi gratis bayar nya pake mental</h2>
+      <p>password <kbd>pkpiptab</kbd></p>
+    </aside>
+
+  </main>
+
+  <div class="bottom-actions">
+    <button id="fun-btn" type="button" onclick="alert('mari hitamkan')">klik ajg</button>
+  </div>
+
+  <footer>
+    <p>ngawi cafe,</p>
+    <p>&copy; 2026 ngawi Café, 15 jomokerto Street. Made with muani; and celupan batang hitam panjang.</p>
+  </footer>
+
+  <p class="disclaimer">
+    ⚠️ <strong>Disclaimer:</strong> website pertama maaf kalo nge gas dan kasar ini juga baru pertama kali dan gabut
+  </p>
+
+  <script>
+    const hour = new Date().getHours();
+    if (hour >= 7 && hour < 17) {
+      document.getElementById("open").innerHTML = "buka ajg buruan beli";
+    } else {
+      document.getElementById("open").innerHTML = "apa bajg kok tutup";
+    }
+  </script>
+
+</body>
+</html>
